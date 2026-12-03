@@ -1,0 +1,314 @@
+# SPACE
+**Category:** space  
+**Source type:** real_knowledge  
+**Document type:** technical_reference  
+**Language:** en  
+**Version:** 1.0
+
+## 1. Introduction
+
+Space science and technology explore the universe and develop systems that operate beyond Earth's atmosphere.
+
+Space activities include astronomy, satellite communications, Earth observation, navigation, planetary exploration and human spaceflight.
+
+Space technology combines physics, mathematics, aerospace engineering, telecommunications, electronics, materials science and computing.
+
+Space missions require highly reliable systems because equipment must operate in environments characterized by vacuum, radiation, extreme temperatures and limited opportunities for physical repair.
+
+## 2. Fundamentals of Space
+
+### 2.1 Earth's Orbit
+
+An orbit is the path followed by an object around another object under gravitational influence.
+
+Satellites remain in orbit when their forward motion and gravitational acceleration produce a continuous curved trajectory around Earth or another celestial body.
+
+Orbital characteristics include:
+- Altitude.
+- Inclination.
+- Eccentricity.
+- Orbital period.
+- Velocity.
+
+### 2.2 Types of Earth Orbits
+
+**Low Earth Orbit (LEO):** relatively close to Earth and commonly used for Earth observation, scientific missions and many satellite constellations.
+
+**Medium Earth Orbit (MEO):** used by several navigation satellite systems.
+
+**Geostationary Orbit (GEO):** a circular orbit above the equator with an orbital period matching Earth's rotation. A satellite in this orbit appears stationary relative to a point on Earth's surface.
+
+Different orbits provide different coverage, latency, resolution and mission capabilities.
+
+### 2.3 Microgravity
+
+Microgravity describes environments where apparent weight is very small, such as conditions experienced by objects in orbit.
+
+It is not the absence of gravity. Orbiting spacecraft and their occupants are continuously falling around Earth together.
+
+Microgravity affects fluid behavior, combustion, biological processes and physical experiments.
+
+## 3. Rocket Propulsion
+
+Rocket propulsion produces thrust by expelling propellant in one direction, generating an opposing reaction force.
+
+### 3.1 Chemical Propulsion
+
+Chemical rockets generate thrust through chemical reactions that release energy and produce high-speed exhaust gases.
+
+Common configurations include:
+- Solid-propellant rockets.
+- Liquid-propellant rockets.
+- Hybrid propulsion systems.
+
+### 3.2 Electric Propulsion
+
+Electric propulsion uses electrical energy to accelerate propellant and generate thrust.
+
+Examples include:
+- Ion propulsion.
+- Hall-effect thrusters.
+
+Electric propulsion can achieve high propellant efficiency but generally produces lower thrust than chemical propulsion. It is useful for certain spacecraft maneuvers and long-duration missions.
+
+### 3.3 Propulsion Trade-offs
+
+Propulsion systems are selected according to mission requirements.
+
+Important factors include:
+- Required thrust.
+- Total impulse.
+- Propellant mass.
+- Power availability.
+- Mission duration.
+- Reliability.
+- System complexity.
+
+## 4. Spacecraft Systems
+
+A spacecraft is composed of systems that work together to complete its mission.
+
+### 4.1 Power System
+
+Spacecraft power systems provide electricity to onboard equipment.
+
+Common sources include:
+- Solar panels.
+- Rechargeable batteries.
+- Radioisotope power systems.
+
+Power management is essential because communication, navigation, scientific instruments and thermal control all require energy.
+
+### 4.2 Communication System
+
+Spacecraft use radio-frequency systems to communicate with ground stations and sometimes with other spacecraft.
+
+Communication systems include:
+- Antennas.
+- Transmitters.
+- Receivers.
+- Signal-processing equipment.
+- Data-handling systems.
+
+Communication links are affected by distance, antenna orientation, available power, interference and signal propagation conditions.
+
+### 4.3 Thermal Control
+
+Spacecraft experience significant temperature variations due to sunlight, shadow and internal heat generation.
+
+Thermal control systems use insulation, radiators, heaters and other techniques to maintain equipment within acceptable temperature limits.
+
+### 4.4 Guidance, Navigation and Control
+
+Guidance determines the desired trajectory or orientation.
+
+Navigation estimates the spacecraft's position and motion.
+
+Control systems adjust spacecraft movement and orientation using thrusters, reaction wheels and other actuators.
+
+### 4.5 Onboard Computing
+
+Spacecraft computers execute commands, manage systems, process sensor information and monitor equipment health.
+
+Reliability is important because communication delays or interruptions can limit immediate intervention from Earth.
+
+## 5. Satellites and Their Applications
+
+Satellites provide services used in everyday life and scientific research.
+
+### 5.1 Communication Satellites
+
+Communication satellites relay signals between different locations.
+
+Applications include:
+- Television broadcasting.
+- Satellite internet.
+- Remote connectivity.
+- Maritime communications.
+- Emergency communication.
+
+### 5.2 Navigation Satellites
+
+Global Navigation Satellite Systems (GNSS) provide positioning, navigation and timing information.
+
+Examples include GPS, Galileo, GLONASS and BeiDou.
+
+Receivers estimate their position using signals transmitted by multiple satellites.
+
+### 5.3 Earth Observation
+
+Earth observation satellites collect data about Earth's surface, atmosphere and oceans.
+
+Applications include:
+- Weather forecasting.
+- Agricultural monitoring.
+- Forest observation.
+- Disaster assessment.
+- Water resource monitoring.
+- Urban development analysis.
+- Climate research.
+
+Sensors may operate in visible, infrared or microwave parts of the electromagnetic spectrum.
+
+## 6. Astronomy and Space Observation
+
+Astronomy studies celestial objects and physical phenomena beyond Earth.
+
+### 6.1 Optical Telescopes
+
+Optical telescopes collect visible light and form images of celestial objects.
+
+They may use lenses or mirrors to collect and focus light.
+
+### 6.2 Radio Telescopes
+
+Radio telescopes detect radio waves emitted by astronomical sources.
+
+Multiple radio telescopes can be combined through interferometry to improve observational capabilities.
+
+### 6.3 Space Telescopes
+
+Space telescopes operate outside Earth's atmosphere, allowing observations that are affected by atmospheric absorption or distortion when made from the ground.
+
+Different telescopes observe different wavelength ranges, including visible light, infrared and X-rays.
+
+## 7. Planetary Exploration
+
+Planetary exploration uses spacecraft, landers, orbiters and rovers to investigate planets, moons, asteroids and other celestial bodies.
+
+### 7.1 Orbiters
+
+Orbiters travel around a celestial body and collect scientific data using onboard instruments.
+
+### 7.2 Landers
+
+Landers descend to the surface of a celestial body and conduct observations or experiments from a fixed location.
+
+### 7.3 Rovers
+
+Rovers are mobile robotic vehicles designed to move across planetary surfaces.
+
+They may carry cameras, scientific instruments, drilling equipment and environmental sensors.
+
+### 7.4 Sample Return Missions
+
+Sample return missions collect material from another celestial body and transport it to Earth for laboratory analysis.
+
+Such missions require complex navigation, landing, collection, containment and return operations.
+
+## 8. Human Spaceflight and Life Support
+
+Human spaceflight introduces requirements that are not present in most robotic missions.
+
+### 8.1 Life Support Systems
+
+Life support systems maintain conditions required for human survival.
+
+They may manage:
+- Oxygen supply.
+- Carbon dioxide removal.
+- Water recovery.
+- Temperature and humidity.
+- Waste management.
+- Atmospheric pressure.
+
+### 8.2 Radiation Protection
+
+Space radiation includes energetic particles from the Sun and sources outside the solar system.
+
+Radiation exposure can affect astronauts and electronic systems.
+
+Protection strategies include mission planning, shielding, monitoring and operational procedures.
+
+### 8.3 Long-Duration Missions
+
+Long-duration missions create challenges involving:
+- Human health.
+- Bone and muscle loss.
+- Psychological well-being.
+- Food production and storage.
+- Resource recycling.
+- Equipment maintenance.
+- Communication delays.
+
+## 9. Limitations and Challenges
+
+Space technology faces important constraints:
+
+- High launch and development costs.
+- Exposure to radiation.
+- Extreme temperatures.
+- Limited repair opportunities.
+- Communication delays.
+- Space debris.
+- Collision risks.
+- Propellant limitations.
+- Planetary protection requirements.
+- Long mission development cycles.
+
+Space debris is a growing concern because inactive satellites and fragments can threaten operational spacecraft.
+
+## 10. Future Research Directions
+
+Research continues in:
+- Reusable launch systems.
+- Advanced electric propulsion.
+- Small satellite platforms.
+- Autonomous spacecraft operations.
+- Lunar exploration.
+- Mars exploration.
+- Space-based astronomy.
+- In-space servicing and manufacturing.
+- Improved life support.
+- Space resource utilization.
+- Planetary defense.
+
+These topics include both demonstrated capabilities and active research. Future settlements or large-scale resource extraction should not be described as established capabilities.
+
+## 11. Key Terminology
+
+- **Orbit:** trajectory of an object around another body under gravitational influence.
+- **LEO:** Low Earth Orbit.
+- **MEO:** Medium Earth Orbit.
+- **GEO:** Geostationary Earth Orbit.
+- **Propulsion:** method of producing force to move a spacecraft.
+- **Thrust:** force produced by a propulsion system.
+- **Payload:** equipment or instruments carried for a mission.
+- **GNSS:** Global Navigation Satellite System.
+- **Earth observation:** collection of information about Earth using remote sensors.
+- **Orbiter:** spacecraft designed to travel around a celestial body.
+- **Lander:** spacecraft designed to reach a surface.
+- **Rover:** mobile robotic exploration vehicle.
+- **Microgravity:** environment with very low apparent weight.
+- **Life support:** systems that maintain conditions necessary for human survival.
+- **Space debris:** non-functional human-made objects in space.
+
+## 12. References
+
+1. NASA – Basics of Space Flight: https://science.nasa.gov/learn/basics-of-space-flight/
+2. NASA – Spacecraft and Rockets: https://www.nasa.gov/
+3. NASA – NASA Technical Reports Server: https://ntrs.nasa.gov/
+4. NASA – Small Spacecraft Systems Virtual Institute: https://www.nasa.gov/smallsat-institute/
+5. European Space Agency: https://www.esa.int/
+6. European Space Agency – Space Safety: https://www.esa.int/Space_Safety
+7. UNOOSA – United Nations Office for Outer Space Affairs: https://www.unoosa.org/

@@ -1,0 +1,410 @@
+# FUTURE OF TECHNOLOGIES
+**Category:** technologies  
+**Source type:** real_knowledge  
+**Document type:** technical_reference  
+**Language:** en  
+**Version:** 1.0
+
+## 1. Introduction
+
+The Future of Technologies explores developments in artificial intelligence, robotics, computing, automation and human-machine interaction.
+
+These technologies influence how people work, communicate, manufacture products, access information and solve complex problems.
+
+Technology innovation combines computer science, mathematics, electronics, mechanical engineering, telecommunications and other scientific disciplines.
+
+This document focuses on artificial intelligence and robotics as two major areas of technological development.
+
+## 2. Artificial Intelligence
+
+Artificial intelligence (AI) is a broad field of computer science concerned with developing systems that perform tasks commonly associated with human intelligence.
+
+These tasks may include recognizing patterns, understanding language, making predictions, planning and generating content.
+
+AI systems do not necessarily think or understand in the same way humans do. Their capabilities depend on their design, training data, algorithms and operating environment.
+
+### 2.1 Machine Learning
+
+Machine learning is a branch of AI in which computer systems identify patterns from data and use them to make predictions or decisions.
+
+The main learning approaches include:
+
+**Supervised learning:** models learn from labeled examples, where the expected output is known.
+
+Applications:
+- Email spam classification.
+- Image recognition.
+- Predicting equipment failures.
+- Medical image classification.
+
+**Unsupervised learning:** models identify patterns or structures in data without predefined labels.
+
+Applications:
+- Customer segmentation.
+- Anomaly detection.
+- Data exploration.
+- Grouping similar documents.
+
+**Reinforcement learning:** an agent learns by interacting with an environment and receiving rewards or penalties.
+
+Applications:
+- Robotics control.
+- Game-playing systems.
+- Resource allocation research.
+- Decision-making simulations.
+
+### 2.2 Deep Learning
+
+Deep learning is a subset of machine learning based on artificial neural networks with multiple layers.
+
+These networks can learn complex representations from large datasets.
+
+Common architectures include:
+- Convolutional neural networks (CNNs).
+- Recurrent neural networks (RNNs).
+- Transformers.
+- Autoencoders.
+
+Deep learning is widely used in computer vision, speech recognition, language processing and generative AI.
+
+### 2.3 Natural Language Processing
+
+Natural language processing (NLP) enables computer systems to process and generate human language.
+
+Applications include:
+- Machine translation.
+- Text classification.
+- Sentiment analysis.
+- Speech transcription.
+- Question answering.
+- Information extraction.
+
+Large language models (LLMs) are trained on large collections of text and other data to perform language-related tasks.
+
+They can generate fluent responses, but they may also produce incorrect information or unsupported statements.
+
+### 2.4 Computer Vision
+
+Computer vision enables machines to analyze images and videos.
+
+Common tasks include:
+- Image classification.
+- Object detection.
+- Image segmentation.
+- Facial analysis.
+- Motion tracking.
+- Scene understanding.
+
+Applications include industrial inspection, autonomous systems, medical imaging and agricultural monitoring.
+
+### 2.5 Generative AI
+
+Generative AI refers to systems capable of generating new content based on patterns learned from training data.
+
+Generated content may include:
+- Text.
+- Images.
+- Audio.
+- Video.
+- Computer code.
+- Three-dimensional content.
+
+Generative models include large language models, diffusion models and other neural network architectures.
+
+Generated content must be evaluated because it can contain factual errors, bias, fabricated references or misleading material.
+
+## 3. Data and AI Systems
+
+Data plays a central role in machine learning.
+
+A typical machine-learning workflow includes:
+
+1. Defining the problem.
+2. Collecting relevant data.
+3. Cleaning and preparing data.
+4. Selecting or designing a model.
+5. Training the model.
+6. Evaluating its performance.
+7. Deploying the system.
+8. Monitoring performance over time.
+
+Important data quality considerations include accuracy, completeness, relevance, representativeness and privacy.
+
+### 3.1 Model Evaluation
+
+AI systems should be evaluated using metrics appropriate to their task.
+
+Examples include:
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Mean absolute error.
+- Mean squared error.
+
+A model with high accuracy may still perform poorly on certain groups or in situations not represented in its evaluation data.
+
+Evaluation should therefore consider the consequences of errors, not only a single performance metric.
+
+## 4. Robotics
+
+Robotics is an engineering field concerned with designing, building, programming and operating robots.
+
+A robot combines mechanical structures, sensors, actuators, control systems and software to perform physical tasks.
+
+### 4.1 Mechanical Structure
+
+The mechanical structure determines a robot's physical form and movement capabilities.
+
+Components may include:
+- Links.
+- Joints.
+- Frames.
+- Wheels.
+- Robotic arms.
+- End effectors.
+
+A robotic arm consists of connected segments and joints that allow it to position and orient a tool or object.
+
+### 4.2 Sensors and Perception
+
+Sensors collect information about the robot's environment and internal state.
+
+Examples include:
+- Cameras.
+- LiDAR.
+- Ultrasonic sensors.
+- Infrared sensors.
+- Force and torque sensors.
+- Encoders.
+- Inertial measurement units.
+
+Sensor data allows a robot to estimate distances, detect objects, measure movement and respond to environmental changes.
+
+### 4.3 Actuators
+
+Actuators produce physical movement.
+
+Common types include:
+- Electric motors.
+- Hydraulic actuators.
+- Pneumatic actuators.
+- Servo motors.
+- Linear actuators.
+
+The appropriate actuator depends on force, speed, precision, energy consumption and environmental conditions.
+
+### 4.4 Control Systems
+
+Robot controllers process information and determine how actuators should move.
+
+Control approaches include:
+- Open-loop control.
+- Closed-loop feedback control.
+- PID control.
+- Model-based control.
+- Adaptive control.
+
+Feedback allows a robot to compare its current state with a desired state and correct errors.
+
+## 5. Robot Navigation and Autonomous Systems
+
+Autonomous robots use sensors, algorithms and control systems to perform tasks with varying levels of human supervision.
+
+### 5.1 Localization
+
+Localization is the process of estimating a robot's position and orientation within an environment.
+
+Robots may use cameras, LiDAR, inertial sensors, GPS or other sources of information.
+
+### 5.2 Mapping
+
+Mapping involves building a representation of an environment.
+
+A map can contain obstacles, surfaces, landmarks and navigable areas.
+
+### 5.3 Simultaneous Localization and Mapping
+
+Simultaneous Localization and Mapping (SLAM) is a technique that allows a robot to estimate its position while building or updating a map of an unfamiliar environment.
+
+SLAM is important in mobile robotics and autonomous navigation.
+
+### 5.4 Path Planning
+
+Path planning determines a route between a starting position and a target.
+
+The robot must consider obstacles, movement constraints and sometimes energy consumption or task priorities.
+
+### 6.1 Assistive Robotics and Mobility Support
+
+Assistive robotics focuses on developing robotic systems that help people with disabilities perform physical activities, improve mobility and increase independence in daily life.
+
+#### Robotic Exoskeletons
+
+Robotic exoskeletons are wearable mechanical structures designed to support or assist body movements. They can help some people with lower-limb mobility impairments perform standing, walking or rehabilitation exercises.
+
+Their operation may involve:
+- Sensors that detect body movement and user intention.
+- Electric motors or other actuators that assist joint movement.
+- Controllers that coordinate movement and maintain stability.
+
+Their use depends on the user's physical condition, the device design and appropriate supervision.
+
+#### Robotic Prosthetics
+
+Robotic prosthetic limbs replace or support the function of a missing limb. Some advanced prostheses use sensors to detect muscle activity and translate signals into movements.
+
+Examples include:
+- Myoelectric hands that use electrical signals from muscles to control movement.
+- Powered prosthetic arms that assist with grasping and manipulating objects.
+- Advanced lower-limb prostheses that support walking.
+
+These systems can help users perform everyday activities, although control, comfort, cost and accessibility remain important challenges.
+
+#### Rehabilitation Robots
+
+Rehabilitation robots assist people during physical therapy after injuries, neurological conditions or other mobility impairments.
+
+They can:
+- Guide repetitive arm or leg movements.
+- Provide controlled resistance or movement assistance.
+- Measure movement and performance.
+- Help therapists monitor rehabilitation progress.
+
+Robotic rehabilitation supports therapy but does not replace professional assessment or care.
+
+#### Assistive Robotic Arms
+
+Robotic arms can help people with limited upper-body mobility perform everyday activities.
+
+Possible tasks include:
+- Picking up objects.
+- Reaching shelves.
+- Moving items between surfaces.
+- Supporting eating or other daily activities.
+
+They may be controlled through joysticks, switches, voice commands or other accessible interfaces.
+
+#### Smart Mobility and Navigation Systems
+
+Robotic and autonomous mobility systems can support people who have difficulty moving independently.
+
+Examples include:
+- Powered wheelchairs with obstacle detection.
+- Robotic wheelchairs with assisted navigation.
+- Mobile robotic assistants that transport objects or accompany users.
+- Navigation systems that identify obstacles and provide guidance.
+
+These systems can reduce some physical barriers and support independent movement, but their effectiveness depends on the environment and safety features.
+
+#### Benefits and Limitations
+
+Assistive robotic systems can improve mobility, support daily activities, increase participation and reduce dependence on human assistance for certain tasks.
+
+However, they face challenges such as:
+- High purchase and maintenance costs.
+- Battery life and operating time.
+- Safety and stability.
+- Comfort and individual adaptation.
+- Accessibility and availability.
+- The need for training and professional support.
+
+Assistive robotics should be designed around users' individual needs. Robots are tools that support human independence, not universal replacements for caregivers or rehabilitation professionals.
+## 7. Human-Robot Interaction
+
+Human-robot interaction (HRI) studies how people and robots communicate, cooperate and share environments.
+
+Interaction methods include:
+- Physical buttons and controls.
+- Touchscreens.
+- Voice interfaces.
+- Gestures.
+- Visual indicators.
+- Haptic feedback.
+
+Important considerations include usability, safety, predictability, accessibility and user trust.
+
+Robots operating near people require suitable sensing, control and safety mechanisms.
+
+## 8. Integration of AI and Robotics
+
+AI can improve a robot's ability to interpret information and adapt to changing conditions.
+
+Examples include:
+- Computer vision for object detection.
+- Machine learning for predictive maintenance.
+- Language models for human-robot communication.
+- Reinforcement learning for control research.
+- AI-based planning and decision support.
+
+However, AI integration does not automatically make a robot fully autonomous. The robot's actual capabilities depend on its sensors, hardware, software, environment and safety constraints.
+
+## 9. Limitations and Challenges
+
+### AI challenges
+- Biased or incomplete training data.
+- Incorrect or unreliable outputs.
+- Limited explainability.
+- Privacy and security risks.
+- High computational requirements.
+- Model performance changes over time.
+- Copyright and intellectual-property questions.
+
+### Robotics challenges
+- Mechanical wear and maintenance.
+- Sensor limitations.
+- Navigation uncertainty.
+- Power and battery constraints.
+- Hardware costs.
+- Safety around humans.
+- Difficulties operating in unpredictable environments.
+
+### Shared challenges
+AI and robotics can affect employment, accessibility, privacy, responsibility and social inequality.
+
+Human oversight and appropriate safety measures remain important in high-impact applications.
+
+## 10. Future Research Directions
+
+Research continues in:
+- More efficient AI models.
+- Multimodal AI systems.
+- Explainable AI.
+- AI safety and evaluation.
+- Autonomous mobile robots.
+- Soft robotics.
+- Humanoid robotics.
+- Swarm robotics.
+- Advanced prosthetics.
+- Human-robot collaboration.
+- Edge AI and embedded intelligence.
+- More reliable autonomous systems.
+
+These research directions have different maturity levels. A research prototype should not be described as a widely deployed commercial technology without supporting evidence.
+
+## 11. Key Terminology
+
+- **Artificial intelligence:** computer systems performing tasks associated with intelligent behavior.
+- **Machine learning:** algorithms that learn patterns from data.
+- **Deep learning:** machine learning based on multilayer neural networks.
+- **NLP:** computational processing of human language.
+- **Computer vision:** analysis of visual information.
+- **Generative AI:** systems that generate new content.
+- **Neural network:** computational model made of interconnected processing units.
+- **Robot:** programmable physical system capable of performing tasks.
+- **Actuator:** component that produces movement.
+- **Sensor:** component that measures information.
+- **Feedback control:** control using measurements of system behavior.
+- **SLAM:** simultaneous localization and mapping.
+- **Autonomy:** ability to perform tasks with limited human intervention.
+- **Human-robot interaction:** study of interaction between humans and robots.
+
+## 12. References
+
+1. NIST – Artificial Intelligence: https://www.nist.gov/artificial-intelligence
+2. NIST – AI Risk Management Framework: https://www.nist.gov/itl/ai-risk-management-framework
+3. Stanford AI Index: https://hai.stanford.edu/ai-index
+4. Google Machine Learning Crash Course: https://developers.google.com/machine-learning/crash-course
+5. NIST – Robotics: https://www.nist.gov/programs-projects/robotics
+6. IEEE Robotics and Automation Society: https://www.ieee-ras.org/
+7. International Federation of Robotics: https://ifr.org/

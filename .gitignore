@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# ChromaDB
+backend/rag/chroma_db/
+
+# Node.js
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Gameplay data
+backend/data/progress.json
+
+# Debug files
+npm-debug.log*

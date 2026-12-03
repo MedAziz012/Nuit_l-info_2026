@@ -1,0 +1,25 @@
+Title: MemoryPatch
+
+Year: 2038
+
+Category: Medical
+
+Type: Fictional invention
+
+Description:
+MemoryPatch is a wearable neural device
+designed to help users retrieve forgotten
+memories through personalized neural
+stimulation.
+
+Purpose:
+Support people experiencing memory impairment.
+
+Potential impact:
+It could change how memory-related conditions
+are treated.
+
+Limitations:
+Its use raises questions about privacy,
+consent and the reliability of reconstructed
+memories.

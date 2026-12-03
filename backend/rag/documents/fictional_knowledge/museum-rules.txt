@@ -1,0 +1,30 @@
+MUSEUM OF HUMAN ACHIEVEMENTS
+
+The museum presents the evolution of human
+innovation between 2026 and 2046.
+
+The museum includes both real historical
+achievements and imaginary future inventions.
+
+Future inventions cover the period from 2026
+to 2046.
+
+All imaginary inventions must be clearly
+identified as fictional.
+
+Each exhibit should include:
+- Title
+- Year
+- Category
+- Description
+- Purpose
+- Impact
+- Limitations
+
+The museum covers:
+- Medicine
+- Pharmaceuticals
+- Information Technology
+- Artificial Intelligence
+- Robotics
+- Astronomy
