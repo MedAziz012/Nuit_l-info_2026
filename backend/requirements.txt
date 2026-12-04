@@ -3,3 +3,7 @@ pydantic
 fastapi
 uvicorn[standard]
 python-multipart
+google-genai
+python-dotenv
+pytest
+httpx
