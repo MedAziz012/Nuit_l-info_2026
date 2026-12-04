@@ -1,52 +1,50 @@
-
 from backend.rag.retrieve import retrieve_knowledge
 
 
+CATEGORY_CONTEXT = {
+    "earth": "Earth science, climate, geology, ecosystems and environmental systems",
+    "health": "health science, medicine, biology, rehabilitation and human wellbeing",
+    "technologies": "engineering, computing, electronics, materials and emerging technologies",
+    "space": "astronomy, astrophysics, space engineering and planetary science",
+    "human_connections": "communication, society, culture, psychology and human interaction",
+}
+
 
 def build_research_questions(exhibit):
-    """
-    Generate focused research questions for each aspect
-    of the exhibit.
-    """
-
-    title = exhibit.title
-    description = exhibit.description
-    principle = exhibit.working_principle or ""
+    """Build research queries from the actual exhibit instead of a fixed topic."""
+    category_context = CATEGORY_CONTEXT.get(
+        exhibit.category,
+        "relevant scientific and technical disciplines",
+    )
+    context = (
+        f"Exhibit: {exhibit.title}. "
+        f"Category: {exhibit.category} ({category_context}). "
+        f"Description: {exhibit.description}. "
+        f"Working principle: {exhibit.working_principle or 'Not provided'}."
+    )
 
     return {
         "scientific_basis": (
-            f"For the fictional invention {title}, identify existing "
-            f"scientific principles and real technologies that could "
-            f"make its concept plausible. Focus on assistive robotics, "
-            f"mobility assistance, robotic exoskeletons and sensors. "
-            f"Concept description: {description}"
+            f"Identify established scientific principles and real technologies "
+            f"relevant to the following exhibit. Separate demonstrated facts "
+            f"from assumptions. {context}"
         ),
-
         "working_principle": (
-            f"Explain the engineering mechanisms that could operate "
-            f"a wearable assistive robotic system. Focus on sensors, "
-            f"actuators, motors, feedback control, movement detection "
-            f"and human-robot interaction. "
-            f"Proposed principle: {principle}"
+            f"Find technical explanations, mechanisms, components and operating "
+            f"principles relevant to this exhibit. Do not assume that a fictional "
+            f"system has been built or tested. {context}"
         ),
         "future_impact": (
-            f"Investigate the potential social and practical impact "
-            f"of assistive robotics for people with mobility difficulties. "
-            f"Focus on how robotic exoskeletons, assistive robotic arms, "
-            f"rehabilitation robots and smart mobility systems can support "
-            f"independence, daily activities, accessibility and social "
-            f"participation. Also examine barriers to adoption, including "
-            f"cost, availability, safety and professional support. "
-            f"Separate benefits already demonstrated by existing systems "
-            f"from possible future developments. Do not assume that "
-            f"future benefits are guaranteed."
+            f"Find credible research that explicitly discusses future directions, "
+            f"forecasts, research roadmaps or anticipated developments relevant "
+            f"to this exhibit. Distinguish projections from present-day capabilities. "
+            f"{context}"
         ),
         "limitations": (
-            f"Identify the technical and practical limitations of "
-            f"wearable assistive robots and robotic mobility systems. "
-            f"Focus on battery life, safety, stability, comfort, "
-            f"cost, maintenance and user adaptation."
-        )
+            f"Identify documented technical, practical, ethical, safety, cost, "
+            f"accessibility or deployment limitations relevant to this exhibit. "
+            f"Prefer documented constraints over speculation. {context}"
+        ),
     }
 
 
@@ -55,35 +53,37 @@ def research_exhibit(exhibit):
     research_results = {}
 
     for research_area, question in questions.items():
-
         print(f"\nResearching: {research_area}")
 
         real_results = retrieve_knowledge(
             question,
-            n_results=5,
+            n_results=6,
             source_type="real_knowledge",
             document_type="technical_reference",
-            categories=["health", "technologies"]
+            categories=[exhibit.category],
         )
 
-        fictional_results = retrieve_knowledge(
-            question,
-            n_results=3,
-            source_type="fictional_knowledge",
-            document_type="fictional_invention",
-            subject=exhibit.title.lower().replace(" ", "")
-        )
+        # Fictional references are kept separate from real scientific evidence.
+        fictional_results = []
+        if exhibit.concept_type in {"fictional", "hypothetical", "unverified"}:
+            fictional_results = retrieve_knowledge(
+                f"{exhibit.title} {exhibit.description}",
+                n_results=3,
+                source_type="fictional_knowledge",
+                document_type="fictional_invention",
+            )
 
         research_results[research_area] = {
             "real_knowledge": real_results,
-            "fictional_knowledge": fictional_results
+            "fictional_knowledge": fictional_results,
         }
 
         print("Real knowledge chunks:", len(real_results))
-        print("Fictional knowledge chunks:", len(fictional_results))
+        print("Fictional context chunks:", len(fictional_results))
 
     return {
         "exhibit_title": exhibit.title,
+        "category": exhibit.category,
         "concept_type": exhibit.concept_type,
-        "research_results": research_results
+        "research_results": research_results,
     }
