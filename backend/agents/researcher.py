@@ -1,7 +1,7 @@
 from backend.rag.retrieve import retrieve_knowledge
 
 
-CATEGORY_CONTEXT = {
+RELATED_CATEGORIES = {\n    "earth": ["earth", "technologies"],\n    "health": ["health", "technologies"],\n    "technologies": ["technologies", "health", "space"],\n    "space": ["space", "technologies", "earth"],\n    "human_connections": ["human_connections", "health", "technologies"],\n}\n\n\nCATEGORY_CONTEXT = {
     "earth": "Earth science, climate, geology, ecosystems and environmental systems",
     "health": "health science, medicine, biology, rehabilitation and human wellbeing",
     "technologies": "engineering, computing, electronics, materials and emerging technologies",
@@ -60,7 +60,7 @@ def research_exhibit(exhibit):
             n_results=6,
             source_type="real_knowledge",
             document_type="technical_reference",
-            categories=[exhibit.category],
+            categories=RELATED_CATEGORIES.get(exhibit.category, [exhibit.category]),
         )
 
         # Fictional references are kept separate from real scientific evidence.
