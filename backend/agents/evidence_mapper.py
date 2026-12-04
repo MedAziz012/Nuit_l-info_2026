@@ -1,156 +1,79 @@
-import re
 from backend.schemas.exhibit import EvidenceItem
 
-STOP_WORDS = {
-    "a", "an", "the", "is", "are", "and", "or",
-    "to", "of", "in", "on", "for", "with", "that",
-    "this", "it", "can", "could", "their", "its",
-    "uses", "use", "using"
-}
-SYNONYMS = {
-    "movement": "move",
-    "movements": "move",
-    "moving": "move",
-    "detection": "detect",
-    "detects": "detect",
-    "sensors": "sensor",
-    "actuators": "actuator",
-    "robotics": "robot",
-    "robotic": "robot",
-    "assistive": "assist"
-}
 
-def tokenize(text):
-    words = re.findall(r"[a-zA-Z]+", text.lower())
-
-    return {
-        SYNONYMS.get(word, word)
-        for word in words
-        if word not in STOP_WORDS
-    }
+CLAIM_AREAS = (
+    "description",
+    "scientific_basis",
+    "working_principle",
+    "future_impact",
+    "limitations",
+)
 
 
-def split_into_passages(text):
-    passages = re.split(r"\n\s*\n", text)
+def _claim_to_text(value):
+    if value is None:
+        return ""
+    if isinstance(value, list):
+        return "\n".join(str(item) for item in value if str(item).strip())
+    return str(value).strip()
 
-    return [
-        passage.strip()
-        for passage in passages
-        if passage.strip()
-    ]
-
-
-def calculate_relevance(claim, passage):
-    claim_words = tokenize(claim)
-    passage_words = tokenize(passage)
-
-    if not claim_words:
-        return 0
-
-    common_words = claim_words.intersection(passage_words)
-
-    return len(common_words) / len(claim_words)
 
 def map_evidence(exhibit, research_results):
+    """
+    Associate retrieved passages with the corresponding exhibit section.
 
+    Retrieval is already semantic (ChromaDB). This stage deliberately does
+    not discard a passage using a brittle keyword-overlap threshold; the
+    Verifier decides whether each candidate actually supports the claim.
+    """
+    research_data = research_results.get("research_results", research_results)
     evidence_items = []
-    seen_evidence = set()
+    seen = set()
 
     claims = {
-        "scientific_basis": exhibit.scientific_basis or "",
-        "working_principle": exhibit.working_principle or "",
-        "description": exhibit.description or ""
+        "description": _claim_to_text(exhibit.description),
+        "scientific_basis": _claim_to_text(exhibit.scientific_basis),
+        "working_principle": _claim_to_text(exhibit.working_principle),
+        "future_impact": _claim_to_text(exhibit.future_impact),
+        "limitations": _claim_to_text(exhibit.limitations),
     }
 
-    # Access the nested research results.
-    research_data = research_results.get(
-        "research_results",
-        research_results
-    )
-
-    for research_area, claim in claims.items():
-
-        if not claim.strip():
+    for research_area in CLAIM_AREAS:
+        claim = claims[research_area]
+        if not claim:
             continue
 
-        # Description claims use scientific basis results for now.
-        lookup_area = research_area
+        # Description is a broad claim; scientific-basis retrieval is the
+        # closest evidence collection available for it.
+        lookup_area = "scientific_basis" if research_area == "description" else research_area
+        area_results = research_data.get(lookup_area, {})
+        candidates = area_results.get("real_knowledge", [])
 
-        if research_area == "description":
-            lookup_area = "scientific_basis"
-
-        area_results = research_data.get(
-            lookup_area,
-            {}
-        )
-
-        real_knowledge = area_results.get(
-            "real_knowledge",
-            []
-        )
-
-        print(f"\n========== {research_area} ==========")
-        print("Retrieved chunks:", len(real_knowledge))
-
-        candidates = []
-
-        for result in real_knowledge:
-
-            passages = split_into_passages(
-                result["content"]
-            )
-
-            for passage in passages:
-
-                score = calculate_relevance(
-                    claim,
-                    passage
-                )
-
-                print(f"Score: {score:.3f}")
-                print(f"Source: {result['source']}")
-                print(f"Passage: {passage[:150]}")
-
-                if score >= 0.35:
-                    candidates.append({
-                        "score": score,
-                        "passage": passage,
-                        "source": result["source"]
-                    })
-
-        candidates.sort(
-            key=lambda item: item["score"],
-            reverse=True
-        )
-
-        for candidate in candidates[:3]:
-
-            evidence_key = (
-                research_area,
-                candidate["source"],
-                candidate["passage"]
-            )
-
-            if evidence_key in seen_evidence:
+        # ChromaDB returns the most semantically relevant chunks first.
+        for result in candidates[:4]:
+            passage = str(result.get("content", "")).strip()
+            source = str(result.get("source") or result.get("source_file") or "Unknown source")
+            if not passage:
                 continue
 
-            seen_evidence.add(evidence_key)
+            key = (research_area, source, passage)
+            if key in seen:
+                continue
+            seen.add(key)
 
             evidence_items.append(
                 EvidenceItem(
                     claim=claim,
-                    evidence_text=candidate["passage"],
-                    source=candidate["source"],
+                    evidence_text=passage,
+                    source=source,
                     research_area=research_area,
                     support_level="unverified",
                     explanation=(
-                        "Candidate passage selected through "
-                        "preliminary keyword matching. "
-                        "Scientific support requires verification."
-                    )
+                        "Candidate retrieved by semantic similarity. "
+                        "Its actual support for the claim has not yet been verified."
+                    ),
                 )
             )
 
-    print("\nTotal evidence items:", len(evidence_items))
-
+    print("Total candidate evidence items:", len(evidence_items))
     return evidence_items
